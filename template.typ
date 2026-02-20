@@ -2,6 +2,7 @@
   nome: str,
   endereco: str,
   linkedin: str,
+  idade: str,
   doc,
 ) = {
   set par(
@@ -12,24 +13,23 @@
     margin: 4cm,
     header-ascent: 1.5em,
     footer: [#set text(13pt)
-    #align(right)[_*Feito usando typst*_]
-    #line(length: 100%)],
+      #align(right)[_*Feito usando typst*_]
+      #line(length: 100%)],
     header: [
       #set align(center)
       #text(18pt, [*#nome*])
       
-      #endereco #h(1em) #linkedin
-      #line(length: 100%)
+      #endereco #linebreak() #linkedin #linebreak() #idade
     ]
   )
   doc
 }
 
 #let exp(
-  titulo:str, 
+  titulo:"", 
   empresa: "",
-  esquerda: str,
-  direita: str,
+  esquerda: "",
+  direita: "",
   desc: "",
 )=[
   #grid(
@@ -38,28 +38,36 @@
       #esquerda
     ],
     [
-      *#titulo* #h(1fr) *#direita*   
-      
-      _*#empresa*_
-      
-      #desc
+      #if titulo != "" and direita != ""  [*#titulo* #h(1fr) *#direita*]
+
+      #if empresa != "" [_*#empresa*_]
+
+      #if desc != "" [#desc]
     ],
   )
-  #v(2em)
+  #v(1em)
 ]
 
 #let curriculo(
   experiencias: array,
   educacao: array,
-  habilidades: content, 
+  habilidades: array, 
 )= {
   text[*Experiências*]
+  line(length: 100%)
   for e in experiencias{
     e
   }
   v(1em)
   text[*Educação*]
+  line(length: 100%)
   for e in educacao{
     e
+  }
+  v(1em)
+  text[*Habilidades*]
+  line(length: 100%)
+  for h in habilidades{
+    h
   }
 }

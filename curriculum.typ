@@ -1,36 +1,20 @@
 #import "template.typ": exp, config, curriculo
-
 #config(
   nome: "Guilherme Augusto Berezanski Ferreira",
-  endereco: "Rua Visconde de Tamandaré",
-  linkedin: "http://linkedin.com/blawg",
+  endereco: "endereço: Rua Visconde de Tamandaré - 175 - CEP: 85506240",
+  linkedin: "email: guilhermeberezanskiferreira@gmail.com",
+  idade: "19 anos, solteiro",
 )[#curriculo(
-    habilidades: [
-      Ele blawga demais slk
-    ],
     experiencias: (
       exp(
-      titulo: "Tentando fazer umas coisa ai",
-      empresa: "Universidade Tecnológica Federal do Paraná",
-      esquerda: [02/08/2022
-    02/08/2026],
-      direita: "85506240",
+      titulo: "Menor aprendiz",
+      empresa: "Friovel",
+      esquerda: [02/08/2020
+    02/08/2023],
+      direita: "Pato Branco",
       desc: [
-        - Blawguei o xilawg
-        - Matei o Bliff
-        - Queimei o blawg
-        ],
-      ),
-      exp(
-      titulo: "Tentando fazer umas coisa ai",
-      empresa: "Universidade Tecnológica Federal do Paraná",
-      esquerda: [02/08/2022
-    02/08/2026],
-      direita: "85506240",
-      desc: [
-        - Blawguei o xilawg
-        - Matei o Bliff
-        - Queimei o blawg
+        - Auxílio no setor de faturamento; correção de preço de cargas, administração e registro dos serviços de transporte, digitalização de tacógrafos.
+        - Auxílio no setor de contabilidade; 
         ],
       ),
     ),
@@ -39,12 +23,39 @@
       exp(
       titulo: "Ensino superior incompleto",
       empresa: "Universidade Tecnológica Federal do Paraná",
-      esquerda: [*Habilidades:*],
-      direita: "UTFPR",
+      esquerda: [2024/1],
+      direita: "UTFPR - Pato Branco",
       desc: [
-        - Blawguei o xilawg
-        - Matei o Bliff
-        - Queimei o blawg
+        Bacharelado em engenharia de computação
+        
+        Período: vespertino e noturno
+        ],
+      ),
+    ),
+   habilidades: (
+      exp(
+      esquerda: [*Idioma:*],
+      desc: [
+        Inglês intermediário - Escrita, leitura, compreensão e fala.
+        ],
+      ),
+      exp(
+      esquerda: [*Informática: *],
+      desc: [
+        Básico de Word, Excel, Power Point e internet em geral.
+
+        Linguagens: C, #h(0.2em)Java, #h(0.2em)Typst.
+        ],
+      ),
+      exp(
+      esquerda: [*Habilidades: *],
+      desc: [
+        - Boa comunicação
+        - Bom relacionamento interpessoal
+        - Bom trabalho em equipe
+        - Boa iniciativa
+        - Proativo
+        - Fácil aprendizado
         ],
       ),
     ),
